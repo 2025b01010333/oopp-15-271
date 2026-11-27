@@ -79,14 +79,11 @@ int main() {
     cout << "\nTotal Amount Payable: Rs. "
          << fixed << setprecision(2)
          << calculateTotal(cart) << endl;
-
-    // Find most expensive item
     Item expensive = findMostExpensiveItem(cart);
 
     cout << "\nMost Expensive Item: " << expensive.name;
     cout << "\nPrice: Rs. " << expensive.price << endl;
 
-    // Apply discount
     applyDiscount(cart);
 
     // Display updated cart
