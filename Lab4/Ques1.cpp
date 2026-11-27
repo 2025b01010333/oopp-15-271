@@ -9,10 +9,8 @@ public:
     int quantity;
     double price;
 };
-
-// Function to display all items
 void displayCart(const vector<Item>& cart) {
-    cout << "\n--------------- SHOPPING CART ---------------\n";
+    cout << "\n---------------SHOPPING CART---------------\n";
 
     cout << left << setw(20) << "Item Name"
          << setw(12) << "Quantity"
@@ -37,7 +35,6 @@ double calculateTotal(const vector<Item>& cart) {
     for (const auto& item : cart) {
         total += item.quantity * item.price;
     }
-
     return total;
 }
 
