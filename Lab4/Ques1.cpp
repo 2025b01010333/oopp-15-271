@@ -46,8 +46,6 @@ void applyDiscount(vector<Item>& cart) {
         }
     }
 }
-
-// Function to find the most expensive item
 Item findMostExpensiveItem(const vector<Item>& cart) {
     auto expensive = cart[0];
 
@@ -62,10 +60,8 @@ Item findMostExpensiveItem(const vector<Item>& cart) {
 
 int main() {
     int n;
-
     cout << "Enter number of items: ";
     cin >> n;
-
     vector<Item> cart(n);
 
     // Input item details
