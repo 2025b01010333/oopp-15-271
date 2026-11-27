@@ -85,12 +85,9 @@ int main() {
     cout << "\nPrice: Rs. " << expensive.price << endl;
 
     applyDiscount(cart);
-
-    // Display updated cart
     cout << "\nShopping Cart After Discount:";
     displayCart(cart);
 
-    // Calculate updated total
     cout << "\nUpdated Cart Total: Rs. "
          << calculateTotal(cart) << endl;
 
