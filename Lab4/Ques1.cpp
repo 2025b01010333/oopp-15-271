@@ -3,8 +3,6 @@
 #include <vector>
 #include <iomanip>
 using namespace std;
-
-// Class to store item details
 class Item {
 public:
     string name;
