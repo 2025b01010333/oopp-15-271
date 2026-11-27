@@ -63,8 +63,6 @@ int main() {
     cout << "Enter number of items: ";
     cin >> n;
     vector<Item> cart(n);
-
-    // Input item details
     for (auto& item : cart) {
         cout << "\nEnter item name: ";
         cin >> item.name;
@@ -76,7 +74,6 @@ int main() {
         cin >> item.price;
     }
 
-    // Display original cart
     cout << "\nOriginal Shopping Cart:";
     displayCart(cart);
 
