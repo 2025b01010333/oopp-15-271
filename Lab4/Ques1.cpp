@@ -76,8 +76,6 @@ int main() {
 
     cout << "\nOriginal Shopping Cart:";
     displayCart(cart);
-
-    // Calculate original total
     cout << "\nTotal Amount Payable: Rs. "
          << fixed << setprecision(2)
          << calculateTotal(cart) << endl;
